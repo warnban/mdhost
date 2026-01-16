@@ -1,0 +1,12 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+  force = false
+
+# Enable Git LFS
+[build.environment]
+  GIT_LFS_ENABLED = "true"

@@ -1,0 +1,23 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/", "destination": "/index.html" },
+    { "source": "/index", "destination": "/index.html" },
+    { "source": "/index-en", "destination": "/index-en.html" },
+    { "source": "/avtozavodskaya", "destination": "/avtozavodskaya.html" },
+    { "source": "/avtozavodskaya-en", "destination": "/avtozavodskaya-en.html" },
+    { "source": "/leninsky", "destination": "/leninsky.html" },
+    { "source": "/leninsky-en", "destination": "/leninsky-en.html" },
+    { "source": "/ostrovityanova", "destination": "/ostrovityanova.html" },
+    { "source": "/ostrovityanova-en", "destination": "/ostrovityanova-en.html" },
+    { "source": "/booking", "destination": "/booking.html" },
+    { "source": "/booking-en", "destination": "/booking-en.html" },
+    { "source": "/gallery", "destination": "/gallery.html" },
+    { "source": "/gallery-en", "destination": "/gallery-en.html" },
+    { "source": "/reviews", "destination": "/reviews.html" },
+    { "source": "/reviews-en", "destination": "/reviews-en.html" },
+    { "source": "/rules", "destination": "/rules.html" },
+    { "source": "/rules-en", "destination": "/rules-en.html" }
+  ]
+}
