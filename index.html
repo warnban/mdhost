@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>M&D HOST - Сеть хостелов в Москве</title>
+
+    <meta name="description" content="M&D HOST - комфортные хостелы в Москве. Три удобных расположения для вашего пребывания в столице.">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://mdhost.ru/">
+    <meta property="og:title" content="M&D HOST - Сеть хостелов в Москве">
+    <meta property="og:description" content="M&D HOST - комфортные хостелы в Москве. Три удобных расположения для вашего пребывания в столице.">
+    <meta property="og:image" content="https://mdhost.ru/images/locations/ostrovityanova/ostrovrecep.jpg">
+    <meta property="og:site_name" content="M&D HOST">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="M&D HOST - Сеть хостелов в Москве">
+    <meta name="twitter:description" content="M&D HOST - комфортные хостелы в Москве. Три удобных расположения для вашего пребывания в столице.">
+    <meta name="twitter:image" content="https://mdhost.ru/images/locations/ostrovityanova/ostrovrecep.jpg">
+
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicon.png">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Lunasima:wght@400;700&display=swap" rel="stylesheet">
+
+    
+
+    
+
+    <script src="https://api-maps.yandex.ru/2.1/?apikey=39957ff0-1167-452e-83c0-579182efd2bd&lang=ru_RU" type="text/javascript"></script>
+
+    
+
+    
+
+    <script src="js/travelline.js"></script>
+
+</head>
+
+<body>
+
+    <a href="#main-content" class="skip-link" aria-label="Перейти к основному контенту">Перейти к основному контенту</a>
+
+    <header class="header" id="header" role="banner">
+
+        <div class="header-top-bar">
+
+            <div class="container">
+
+                <div class="header-top-wrapper">
+
+                    <a href="index" class="header-logo-link" onclick="if(window.location.pathname.replace(/\.html$/, '').replace(/\/$/, '') === '' || window.location.pathname.replace(/\.html$/, '').replace(/\/$/, '') === '/' || window.location.pathname.includes('/index') && !window.location.pathname.includes('/index-')) { event.preventDefault(); event.stopPropagation(); window.scrollTo({top: 0, behavior: 'smooth'}); return false; }">
+
+                        <span class="logo-text-nav">M&D HOST</span>
+
+                        <span class="logo-subtitle">Хостел в Москве</span>
+
+                    </a>
+
+                    <div class="header-actions">
+
+                        <a href="booking" class="btn-header btn-booking">Забронировать</a>
+
+                        <button class="btn-header btn-call" id="btnCall">Позвонить</button>
+
+                        <div class="header-language-nav">
+
+                            <a href="#" class="active">RU</a>
+
+                            <span>|</span>
+
+                            <a href="index-en">EN</a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <nav class="header-nav" role="navigation" aria-label="Основная навигация">
+
+            <div class="container">
+
+                <div class="nav-wrapper">
+
+                    <button class="menu-toggle" id="menuToggle" aria-label="Меню" aria-expanded="false" aria-controls="navMenu">
+
+                        <span></span>
+
+                        <span></span>
+
+                        <span></span>
+
+                    </button>
+
+                    <div class="nav-menu" id="navMenu">
+
+                        <ul class="nav-list">
+                            <li><a href="#locations">Филиалы</a></li>
+
+                            <li><a href="#services">Услуги</a></li>
+
+                            <li><a href="gallery">Галерея</a></li>
+
+                            <li><a href="rules">Правила проживания</a></li>
+
+                            <li><a href="reviews">Отзывы</a></li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    
+
+    <div class="modal-overlay" id="phoneModal">
+
+        <div class="modal-content">
+
+            <button class="modal-close" id="modalClose" aria-label="Закрыть">&times;</button>
+
+            <h3 class="modal-title">Свяжитесь с нами</h3>
+
+            <div class="modal-phones">
+
+                <div class="modal-phone-item">
+
+                    <a href="tel:+79031258822" class="modal-phone-link">+7 (903) 125-88-22</a>
+
+                    <span class="modal-phone-label">Хостел на Островитянова</span>
+
+                </div>
+
+                <div class="modal-phone-item">
+
+                    <a href="tel:+79031288822" class="modal-phone-link">+7 (903) 128-88-22</a>
+
+                    <span class="modal-phone-label">Хостел на Ленинском</span>
+
+                </div>
+
+                <div class="modal-phone-item">
+
+                    <a href="tel:+79032668822" class="modal-phone-link">+7 (903) 266-88-22</a>
+
+                    <span class="modal-phone-label">Хостел на Автозаводской</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    
+
+    <section class="hero">
+
+        <div class="video-container">
+
+            <video autoplay muted loop playsinline class="hero-video" id="heroVideo">
+
+                <source src="assets/video/short.mov" type="video/mp4">
+
+                Ваш браузер не поддерживает видео.
+
+            </video>
+
+            <div class="video-overlay"></div>
+
+        </div>
+
+        <div class="hero-content">
+
+            <div class="container">
+
+                <div class="hero-text">
+
+                    <h1 class="hero-title">Добро пожаловать в M&D HOST</h1>
+
+                    <p class="hero-subtitle">Комфортное размещение в центре Москвы</p>
+
+                    <div class="hero-buttons">
+
+                        <a href="booking" class="btn btn-primary">Забронировать номер</a>
+
+                        <a href="#accommodation" class="btn btn-secondary">Узнать больше</a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="hero-scroll">
+
+            <a href="#accommodation" class="scroll-down">
+
+                <span>Листайте вниз</span>
+
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+
+                    <path d="M7 10L12 15L17 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+                </svg>
+
+            </a>
+
+        </div>
+
+    </section>
+
+    
+
+    <main id="main-content" role="main">
+
+        
+
+        <section id="accommodation" class="section accommodation-section">
+
+            <div class="container">
+
+                <div class="section-header">
+
+                    <h2 class="section-title">Наши преимущества</h2>
+
+                </div>
+
+                <div class="advantages-grid">
+
+                    <div class="advantage-card">
+
+                        <div class="advantage-icon">
+
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+
+                                <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+                                <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+                                <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+                            </svg>
+
+                        </div>
+
+                        <h3>Три хостела в Москве</h3>
+
+                        <p>Удобное расположение в разных районах столицы для вашего комфорта</p>
+
+                    </div>
+
+                    <div class="advantage-card">
+
+                        <div class="advantage-icon">
+
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+
+                                <path d="M20 7H4C2.89543 7 2 7.89543 2 9V19C2 20.1046 2.89543 21 4 21H20C21.1046 21 22 20.1046 22 19V9C22 7.89543 21.1046 7 20 7Z" stroke="currentColor" stroke-width="2"/>
+
+                                <path d="M16 21V5C16 3.89543 15.1046 3 14 3H10C8.89543 3 8 3.89543 8 5V21" stroke="currentColor" stroke-width="2"/>
+
+                            </svg>
+
+                        </div>
+
+                        <h3>Быстрое заселение</h3>
+
+                        <p>Заселение занимает не более 5 минут.</p>
+
+                    </div>
+
+                    <div class="advantage-card">
+
+                        <div class="advantage-icon">
+
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+
+                                <path d="M12 2C15.866 2 19 5.13401 19 9C19 14.25 12 22 12 22C12 22 5 14.25 5 9C5 5.13401 8.13401 2 12 2Z" stroke="currentColor" stroke-width="2"/>
+
+                            </svg>
+
+                        </div>
+
+                        <h3>Удобное расположение</h3>
+
+                        <p>Близость к метро и основным достопримечательностям Москвы</p>
+
+                    </div>
+
+                    <div class="advantage-card">
+
+                        <div class="advantage-icon">
+
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+
+                                <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z" stroke="currentColor" stroke-width="2"/>
+
+                                <path d="M12 6V12L16 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+
+                            </svg>
+
+                        </div>
+
+                        <h3>Круглосуточная работа</h3>
+
+                        <p>Наша служба приёма и размещения готова помочь вам в любое время суток</p>
+
+                    </div>
+
+                    <div class="advantage-card">
+
+                        <div class="advantage-icon">
+
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+
+                                <path d="M12 2V22" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+
+                                <path d="M17 5H9.5C8.57174 5 7.6815 5.36875 7.02513 6.02513C6.36875 6.6815 6 7.57174 6 8.5C6 9.42826 6.36875 10.3185 7.02513 10.9749C7.6815 11.6312 8.57174 12 9.5 12H14.5C15.4283 12 16.3185 12.3687 16.9749 13.0251C17.6312 13.6815 18 14.5717 18 15.5C18 16.4283 17.6312 17.3185 16.9749 17.9749C16.3185 18.6312 15.4283 19 14.5 19H6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+                            </svg>
+
+                        </div>
+
+                        <h3>Скидка за длительное проживание</h3>
+
+                        <p>При единовременной оплате от 10 дней, скидка 100 руб/сутки, при оплате от 1 месяца - скидка 10% за все время проживания</p>
+
+                        <p class="advantage-note">*при оплате наличными</p>
+
+                    </div>
+
+                    <div class="advantage-card">
+
+                        <div class="advantage-icon">
+
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+
+                                <path d="M12 3V18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+                                <path d="M8 18H16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+                                <path d="M10 18V21H14V18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+                                <path d="M12 3L9 6L12 8L15 6L12 3Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+                                <path d="M7 18L5 20H19L17 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+                            </svg>
+
+                        </div>
+
+                        <h3>Уборка</h3>
+
+                        <p>Регулярная смена постельного белья и полотенец.</p>
+
+                    </div>
+
+                    <div class="advantage-card">
+
+                        <div class="advantage-icon">
+
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+
+                                <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+                            </svg>
+
+                        </div>
+
+                        <h3>Качественное обслуживание</h3>
+
+                        <p>Профессиональный персонал и индивидуальный подход к каждому гостю</p>
+
+                    </div>
+
+                    <div class="advantage-card">
+
+                        <div class="advantage-icon">
+
+                            <svg width="48" height="48" viewBox="0 0 24 24" fill="none">
+
+                                <path d="M3 9L12 2L21 9V20C21 20.5304 20.7893 21.0391 20.4142 21.4142C20.0391 21.7893 19.5304 22 19 22H5C4.46957 22 3.96086 21.7893 3.58579 21.4142C3.21071 21.0391 3 20.5304 3 20V9Z" stroke="currentColor" stroke-width="2"/>
+
+                                <path d="M9 22V12H15V22" stroke="currentColor" stroke-width="2"/>
+
+                                <path d="M2 9H22" stroke="currentColor" stroke-width="2"/>
+
+                            </svg>
+
+                        </div>
+
+                        <h3>Современный интерьер</h3>
+
+                        <p>Стильный ремонт в лофт-стиле с удобной мебелью и продуманным дизайном</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        
+
+        <section id="locations" class="section locations-section">
+
+            <div class="container">
+
+                <div class="section-header">
+
+                    <h2 class="section-title">Наши филиалы</h2>
+
+                    <p class="section-subtitle">Выберите удобное для вас расположение</p>
+
+                </div>
+
+                <div class="locations-grid">
+
+                    <div class="location-card">
+
+                        <div class="location-image">
+
+                            <img src="images/locations/ostrovityanova/ostrovrecep.jpg" alt="M&D HOST Островитянова" class="location-img" loading="lazy">
+
+                        </div>
+
+                        <div class="location-content">
+
+                            <h3>M&D HOST на Островитянова</h3>
+
+                            <p class="location-address">Москва, ул. Островитянова, 9к3</p>
+
+                            <p class="location-description">Уютный хостел на 6 номеров в 5 минутах от метро «РУДН». Рядом расположены клиники им. Кулакова и Рогачева, РУДН, РНИМУ им. Пирогова, МГИМО и другие вузы.</p>
+
+                            <div class="location-buttons">
+                                <a href="booking?hotel_id=13794" class="btn btn-booking-dark">Забронировать</a>
+                                <a href="ostrovityanova" class="btn btn-more">
+                                    Подробнее
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                        <path d="M10 7L15 12L10 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </a>
+                            </div>
+
+                            <p class="location-registry">Реестровый номер: <a href="https://tourism.fsa.gov.ru/ru/resorts/hotels/dd6b7671-c608-11ef-92da-5f41daff444c/about-resort">С772024019830</a></p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="location-card">
+
+                        <div class="location-image">
+
+                            <img src="images/locations/leninsky/lenrecep.jpg" alt="M&D HOST Ленинский" class="location-img" loading="lazy">
+
+                        </div>
+
+                        <div class="location-content">
+
+                            <h3>M&D HOST на Ленинском</h3>
+
+                            
+                            <p class="location-address">Москва, Ленинский проспект, 99</p>
+
+                            <p class="location-description">Хостел на 9 номеров у метро «Новаторская». В пешей доступности Воронцовский парк, Удальцовские пруды, учебные и деловые объекты. Рядом вся инфраструктура: ТЦ, кафе, супермаркеты.
+
+                                Станция на Кольцевой линии обеспечивает быстрый доступ в центр, а также удобную дорогу до РУДН, МГИМО, МИРЭА и других вузов.</p>
+
+                            <div class="location-buttons">
+                                <a href="booking?hotel_id=34992" class="btn btn-booking-dark">Забронировать</a>
+                                <a href="leninsky" class="btn btn-more">
+                                    Подробнее
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                        <path d="M10 7L15 12L10 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </a>
+                            </div>
+
+                            <p class="location-registry">Реестровый номер: <a href="https://tourism.fsa.gov.ru/ru/resorts/hotels/57ad06f0-c608-11ef-92da-35b691295261/about-resort">С772024007616</a></p>
+
+                        </div>
+
+                    </div>
+
+                    <div class="location-card">
+
+                        <div class="location-image">
+
+                            <img src="images/locations/avtozavodsky/reception.jpg" alt="M&D HOST Автозаводский" class="location-img" loading="lazy">
+
+                        </div>
+
+                        <div class="location-content">
+
+                            <h3>M&D HOST на Автозаводской</h3>
+
+                            <p class="location-address">Москва, 3-й Автозаводский проезд, 4</p>
+
+                            <p class="location-description">Отличная локация у метро «Автозаводская»<br />
+
+                                В 3 минутах от метро и в 1 остановке от Павелецкого вокзала. Быстрый доступ в центр и по городу.
+
+                                В шаговой доступности ТЦ, ЦСКА Арена, ЗИЛ, LOFT HALL, фитнес-клубы, кафе и бизнес-центры. А для отдыха — тихий пруд в 10 минутах ходьбы.
+
+                                </p>
+
+                            <div class="location-buttons">
+                                <a href="booking?hotel_id=46217" class="btn btn-booking-dark">Забронировать</a>
+                                <a href="avtozavodskaya" class="btn btn-more">
+                                    Подробнее
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                        <path d="M10 7L15 12L10 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                </a>
+                            </div>
+
+                            <p class="location-registry">Реестровый номер: <a href="https://tourism.fsa.gov.ru/ru/resorts/hotels/848c5f4e-c606-11ef-92da-15d5f68ffa8f/about-resort">С772024011797</a></p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        
+
+        <section id="services" class="section services-section">
+
+            <div class="container">
+
+                <div class="section-header">
+
+                    <h2 class="section-title">Услуги</h2>
+
+                </div>
+
+                <div class="services-grid">
+
+                    <div class="service-item">
+
+                        <h4>Wi-Fi</h4>
+
+                        <p>Бесплатный высокоскоростной интернет во всех номерах</p>
+
+                    </div>
+
+                    <div class="service-item">
+
+                        <h4>Парковка</h4>
+
+                        <p>Общедомовая бесплатная парковка во дворе.</p>
+
+                        <p class="service-note">Ограниченное количество мест.</p>
+
+                    </div>
+
+                    <div class="service-item">
+
+                        <h4>Общая кухня</h4>
+
+                        <p>Оснащенная кухня для самостоятельного приготовления</p>
+
+                    </div>
+
+                    <div class="service-item">
+
+                        <h4>Прачечная</h4>
+
+                        <p>Стиральная машина и сушилка для вашего удобства</p>
+
+                    </div>
+
+                    <div class="service-item">
+
+                        <h4>Общая зона</h4>
+
+                        <p>Комфортная зона отдыха для гостей</p>
+
+                    </div>
+
+                    <div class="service-item">
+
+                        <h4>Безопасность</h4>
+
+                        <p>Круглосуточная охрана и видеонаблюдение</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        
+
+        <section id="contact" class="section contact-section">
+
+            <div class="container">
+
+                <div class="section-header">
+
+                    <h2 class="section-title">Наши филиалы на карте</h2>
+
+                </div>
+
+                <div class="map-wrapper">
+
+                    <div class="map-container">
+
+                        <div id="yandex-map"></div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    
+
+    <footer class="footer" role="contentinfo">
+
+        <div class="container">
+
+            <div class="footer-content">
+
+                <div class="footer-left">
+
+                    <h4 class="footer-section-title">Адреса:</h4>
+
+                    <div class="footer-address-item">
+                        <p class="footer-address">Москва, м. Университет дружбы народов, ул. Островитянова 9к3</p>
+                        <a href="tel:+79031258822" class="footer-phone">
+                            +7 (903) 125-88-22
+                        </a>
+                    </div>
+
+                    <div class="footer-address-item">
+                        <p class="footer-address">Москва, Ленинский проспект, 99</p>
+                        <a href="tel:+79031288822" class="footer-phone">
+                            +7 (903) 128-88-22
+                        </a>
+                    </div>
+
+                    <div class="footer-address-item">
+                        <p class="footer-address">Москва, 3-й Автозаводский проезд, 4</p>
+                        <a href="tel:+79032668822" class="footer-phone">
+                            +7 (903) 266-88-22
+                        </a>
+                    </div>
+
+                </div>
+
+                <div class="footer-right">
+
+                    <h4 class="footer-section-title">Мы принимаем:</h4>
+
+                    <div class="footer-payment-methods">
+                        <svg class="footer-payment-icon" width="45" height="45">
+                            <use xlink:href="images/footer/sprite.footer.svg#cash"></use>
+                        </svg>
+                        <svg class="footer-payment-icon" width="45" height="45">
+                            <use xlink:href="images/footer/sprite.footer.svg#card"></use>
+                        </svg>
+                        <img src="images/footer/paypass.svg" class="footer-payment-icon footer-payment-icon-paypass" alt="PayPass" width="45" height="45">
+                    </div>
+
+                    <div class="footer-email">
+                        Почта: <a href="mailto:info@mdhost.ru">info@mdhost.ru</a>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <p class="footer-copyright">&copy; 2026 M&D Host.</p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="js/main.js"></script>
+
+    
+
+    
+
+    <script type="text/javascript">
+        // Wait for Yandex Maps API to load
+        function initYandexMap() {
+            if (typeof ymaps === 'undefined') {
+                console.warn('Yandex Maps API not loaded yet, retrying...');
+                setTimeout(initYandexMap, 100);
+                return;
+            }
+
+            ymaps.ready(function () {
+                var mapContainer = document.getElementById('yandex-map');
+                if (!mapContainer) {
+                    console.warn('Map container not found');
+                    return;
+                }
+
+                var map = new ymaps.Map('yandex-map', {
+
+                    center: [55.674, 37.557], // Центр между всеми хостелами
+
+                    zoom: 11,
+
+                    controls: ['zoomControl', 'fullscreenControl']
+
+                });
+
+                // Хостел на Островитянова
+
+                var ostrovityanovaPlacemark = new ymaps.Placemark([55.645434, 37.497896], {
+
+                balloonContentHeader: '<strong style="font-size: 18px; color: #000;">M&D HOST на Островитянова</strong>',
+
+                balloonContentBody: '<div style="font-family: Lunasima, Arial, sans-serif; color: #333;"><p style="margin: 10px 0; color: #666;">Москва, ул. Островитянова, 9к3</p><p style="margin: 10px 0;"><a href="tel:+79031258822" style="color: #000; font-weight: 600; text-decoration: none;">+7 (903) 125-88-22</a></p><p style="margin: 15px 0 0 0;"><a href="booking?hotel_id=13794" style="display: inline-block; padding: 10px 20px; background: #000; color: #fff !important; text-decoration: none; border-radius: 4px; font-weight: 500; transition: background 0.3s;">Забронировать</a></p></div>',
+
+                hintContent: 'Хостел на Островитянова'
+
+            }, {
+
+                preset: 'islands#blackStretchyIcon'
+
+            });
+
+                // Хостел на Ленинском
+
+                var leninskyPlacemark = new ymaps.Placemark([55.669392, 37.519818], {
+
+                balloonContentHeader: '<strong style="font-size: 18px; color: #000;">M&D HOST на Ленинском</strong>',
+
+                balloonContentBody: '<div style="font-family: Lunasima, Arial, sans-serif; color: #333;"><p style="margin: 10px 0; color: #666;">Москва, Ленинский проспект, 99</p><p style="margin: 10px 0;"><a href="tel:+79031288822" style="color: #000; font-weight: 600; text-decoration: none;">+7 (903) 128-88-22</a></p><p style="margin: 15px 0 0 0;"><a href="booking?hotel_id=34992" style="display: inline-block; padding: 10px 20px; background: #000; color: #fff !important; text-decoration: none; border-radius: 4px; font-weight: 500; transition: background 0.3s;">Забронировать</a></p></div>',
+
+                hintContent: 'Хостел на Ленинском'
+
+            }, {
+
+                preset: 'islands#blackStretchyIcon'
+
+            });
+
+                // Хостел на Автозаводской
+
+                var avtozavodskayaPlacemark = new ymaps.Placemark([55.707074, 37.653920], {
+
+                balloonContentHeader: '<strong style="font-size: 18px; color: #000;">M&D HOST на Автозаводской</strong>',
+
+                balloonContentBody: '<div style="font-family: Lunasima, Arial, sans-serif; color: #333;"><p style="margin: 10px 0; color: #666;">Москва, 3-й автозаводский проезд, 4</p><p style="margin: 10px 0;"><a href="tel:+79032668822" style="color: #000; font-weight: 600; text-decoration: none;">+7 (903) 266-88-22</a></p><p style="margin: 15px 0 0 0;"><a href="booking?hotel_id=46217" style="display: inline-block; padding: 10px 20px; background: #000; color: #fff !important; text-decoration: none; border-radius: 4px; font-weight: 500; transition: background 0.3s;">Забронировать</a></p></div>',
+
+                hintContent: 'Хостел на Автозаводской'
+
+            }, {
+
+                preset: 'islands#blackStretchyIcon'
+
+            });
+
+                // Добавляем метки на карту
+
+                map.geoObjects.add(ostrovityanovaPlacemark);
+
+                map.geoObjects.add(leninskyPlacemark);
+
+                map.geoObjects.add(avtozavodskayaPlacemark);
+
+                // Подгоняем границы карты так, чтобы все метки были видны
+
+                map.setBounds(map.geoObjects.getBounds(), {
+
+                    checkZoomRange: true
+
+                });
+
+            });
+        }
+
+        // Start initialization when DOM is ready
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', initYandexMap);
+        } else {
+            initYandexMap();
+        }
+
+    </script>
+
+    <!-- Yandex.Metrika counter -->
+    <script type="text/javascript">
+       (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+       m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+       (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+       ym(64935715, "init", {
+            clickmap:true,
+            trackLinks:true,
+            accurateTrackBounce:true,
+            webvisor:true
+       });
+    </script>
+    <noscript><div><img src="https://mc.yandex.ru/watch/64935715" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+    <!-- /Yandex.Metrika counter -->
+
+</body>
+
+</html>
+

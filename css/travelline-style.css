@@ -1,0 +1,26 @@
+
+
+
+iframe[id*='tlFrame'] {
+    max-width: none;
+    transition: none;
+}
+
+.tl-wrapper {
+    width: 100%;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+#tl-booking-form {
+    min-height: 400px;
+}
+
+#tl-search-form {
+    min-height: 200px;
+}
+
+.tl-container {
+    padding: 0 29px;
+    margin: 0 auto;
+}

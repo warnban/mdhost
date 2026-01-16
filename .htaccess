@@ -1,0 +1,33 @@
+# Enable URL rewriting
+RewriteEngine On
+RewriteBase /
+
+# Don't rewrite if the request is for an existing file or directory
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Handle root path - serve index.html
+RewriteRule ^$ index.html [L]
+
+# Handle /index and /index-en explicitly (must be before general rule)
+RewriteRule ^index/?$ index.html [L]
+RewriteRule ^index-en/?$ index-en.html [L]
+
+# If the request is for a clean URL (without .html), try to add .html
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.*)$ $1.html [L]
+
+# Redirect requests with .html to clean URLs (301 permanent redirect)
+# But skip if it's the root request or index files
+RewriteCond %{THE_REQUEST} ^[A-Z]{3,}\s/+([^?\s]*?)\.html(\?[^\s]*)?\s [NC]
+RewriteCond %{REQUEST_URI} !^/$
+RewriteCond %{REQUEST_URI} !^/index\.html$
+RewriteCond %{REQUEST_URI} !^/index-en\.html$
+RewriteRule ^ /%1%2? [R=301,L]
+
+# Prevent directory listing
+Options -Indexes
+
+# Set default index files
+DirectoryIndex index.html index-en.html
